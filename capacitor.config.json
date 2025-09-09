@@ -1,0 +1,30 @@
+{
+  "appId": "com.znetlive.promeet",
+  "appName": "ProMeet",
+  "webDir": "docs",
+  "telemetry": false,
+  "plugins": {
+    "Browser": {
+      "presentationStyle": "fullscreen"
+    },
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true,
+    "allowNavigation": [
+      "cholebhature.netlify.app",
+      "*.linkedin.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true,
+    "useLegacyBridge": true
+  },
+  "ios": {
+    "scheme": "com.znetlive.promeet"
+  }
+}
